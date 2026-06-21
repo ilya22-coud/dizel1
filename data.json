@@ -1,0 +1,48 @@
+{
+  "1668100333": {
+    "refuel_start_odometer": 737000.0,
+    "last_refuel_odometer": 737800.0,
+    "last_liters": 89.0,
+    "last_consumption_l100": 11.125,
+    "last_trip_km": 800.0,
+    "end_odometer_temp": null,
+    "pending_action": null,
+    "baseline_l100": 12.2
+  },
+  "979157517": {
+    "refuel_start_odometer": 737000.0,
+    "last_refuel_odometer": 737800.0,
+    "last_liters": 89.0,
+    "last_consumption_l100": 11.125,
+    "last_trip_km": 800.0,
+    "end_odometer_temp": null,
+    "pending_action": null,
+    "baseline_l100": 12.5
+  },
+  "messages": {
+    "979157517_52": {
+      "user_id": 979157517,
+      "chat_id": 979157517,
+      "message_id": 52,
+      "timestamp": 1782059888.0592263
+    },
+    "979157517_54": {
+      "user_id": 979157517,
+      "chat_id": 979157517,
+      "message_id": 54,
+      "timestamp": 1782059896.583786
+    },
+    "979157517_56": {
+      "user_id": 979157517,
+      "chat_id": 979157517,
+      "message_id": 56,
+      "timestamp": 1782059902.2228856
+    },
+    "979157517_58": {
+      "user_id": 979157517,
+      "chat_id": 979157517,
+      "message_id": 58,
+      "timestamp": 1782059905.1544154
+    }
+  }
+}
